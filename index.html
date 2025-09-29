@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Brazil Job Searcher — Mobile Webapp</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <h1>Brazil Job Searcher</h1>
+    <p>Use your LinkedIn profile or paste your resume to find recent job postings across Brazilian states and sites. Mobile friendly — you can add this to your home screen.</p>
+  </header>
+
+  <main>
+    <label>LinkedIn profile URL (optional)</label>
+    <input id="linkedinUrl" type="url" placeholder="https://www.linkedin.com/in/your-profile" value="http://www.linkedin.com/in/fabiovieira-engineer-43381a50">
+
+    <label>Or paste resume / profile text</label>
+    <textarea id="profileText" placeholder="Cole aqui seu resumo ou perfil (recomendado se o LinkedIn exigir login)"></textarea>
+
+    <details open>
+      <summary>Estados (selecione)</summary>
+      <div id="states" class="grid">
+        <label><input type="checkbox" value="Rio+Grande+do+Sul" checked> Rio Grande do Sul</label>
+        <label><input type="checkbox" value="Santa+Catarina" checked> Santa Catarina</label>
+        <label><input type="checkbox" value="Paraná" checked> Paraná</label>
+        <label><input type="checkbox" value="São+Paulo" checked> São Paulo</label>
+        <label><input type="checkbox" value="Minas+Gerais" checked> Minas Gerais</label>
+        <label><input type="checkbox" value="Rio+de+Janeiro"> Rio de Janeiro</label>
+        <label><input type="checkbox" value="Bahia"> Bahia</label>
+        <label><input type="checkbox" value="Distrito+Federal"> Distrito Federal</label>
+      </div>
+    </details>
+
+    <details>
+      <summary>Sites de vagas (selecione)</summary>
+      <div id="sites" class="grid">
+        <label><input type="checkbox" value="indeed" checked> Indeed (br)</label>
+        <label><input type="checkbox" value="vagas" checked> Vagas.com.br</label>
+        <label><input type="checkbox" value="infojobs" checked> InfoJobs</label>
+        <label><input type="checkbox" value="google" checked> Google site: search</label>
+        <label><input type="checkbox" value="catho" checked> Catho</label>
+        <label><input type="checkbox" value="glassdoor" checked> Glassdoor BR</label>
+        <label><input type="checkbox" value="linkedinjobs" checked> LinkedIn Jobs</label>
+        <label><input type="checkbox" value="trabalhabrasil" checked> TrabalhaBrasil</label>
+        <label><input type="checkbox" value="trampos" > Trampos.co</label>
+        <label><input type="checkbox" value="jooble" > Jooble</label>
+      </div>
+    </details>
+
+    <div class="controls">
+      <button id="searchBtn">Buscar vagas</button>
+      <button id="previewBtn">Ver URLs (preview)</button>
+    </div>
+
+    <section id="log"></section>
+
+    <footer>
+      <small>Observação: alguns sites (LinkedIn, Glassdoor) podem solicitar login. Se o LinkedIn bloquear acesso, cole o texto do seu perfil na caixa acima.</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
