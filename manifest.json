@@ -1,0 +1,20 @@
+{
+  "name": "Brazil Job Searcher",
+  "short_name": "JobSearcherBR",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "Mobile-friendly webapp that builds job searches across Brazilian job sites using your LinkedIn or pasted profile.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
